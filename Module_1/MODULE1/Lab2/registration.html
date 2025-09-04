@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Registration Page</title>
+    </head>
+    <body>
+        <a href="index.html">Home</a>
+
+        <form>
+            <p>
+                <label for = "name">Enter Your Name: </label><br/>
+                <input type = "text" id = "name">
+            </p>
+            <p>
+                <label for="gender">Select Your Gender: </label><br />
+                <input type="radio" name="gender" id="Male" value="Male">
+                <label for="Male">Male</label>
+                <input type="radio" name="gender" id="Female" value="Female">
+                <label for="Female">Female</label>
+            </p>
+            <p>
+                <label for="userId">User Name: </label><br/>
+                <input type="text" id="userId">
+            </p>
+            <p>
+                <label for="password">Password: </label><br/>
+                <input type="password" id="password">
+            </p>
+            <p>
+                <label for="email">Enter Your Email: </label><br/>
+                <input type="email" id="email">
+            </p>
+            <p>
+                <label for="address">Address for Correspondence: </label><br />
+                <textarea id="address" name="address" rows="5" cols="30"></textarea><br />
+            </p>
+            <p>
+                <h4>Shopping Interests</h4>
+                <input type="checkbox" id="ele" name="Electronics" value="Electronics">
+                <label for="ele">Electronics</label><br/>
+                <input type="checkbox" id="fashion" name="Fashion" value="Fashion">
+                <label for="ele">Fashion</label><br/>
+                <input type="checkbox" id="books" name="Books" value="Books">
+                <label for="ele">Books</label><br/>
+                <input type="checkbox" id="movies" name="Movies" value="Movies">
+                <label for="ele">Movies</label><br/>
+                <input type="checkbox" id="music" name="Music" value="Music">
+                <label for="ele">Music</label><br/>
+                <input type="checkbox" id="toys" name="Toys" value="Toys">
+                <label for="ele">Toys</label><br/>
+            </p>
+
+            <p>
+                <label for="category">Select the Category: </label>
+                <select id="category" name="category">
+                    <option value="" disabled selected>Select Category</option>
+                    <option value="Premium">Premium</option>
+                    <option value="Regular">Regular</option>
+                </select>
+            </p>
+
+            <p>
+                <input type="submit" value="Submit">
+            </p>
+
+            <footer>
+                <hr />
+                <p>&copy; 2025 Registration Lab. All rights reserved.</p>
+            </footer>
+        </form>
+    </body>
+</html>
